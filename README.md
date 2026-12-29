@@ -25,7 +25,7 @@ The project includes:
   structured dilemmas
 - **Experiment 2** - between-subjects behavioural study testing whether
   exposure to model predictions shifts participant moral choices
-  (three conditions, N = 18 after manipulation check exclusion)
+  (three conditions; 24 took part, 18 analysed after the manipulation check)
 - **Streamlit application** - interactive demonstration and experimental
   platform
 
@@ -268,6 +268,11 @@ totals) and the difference-vector featurisation schema.
 | Log-loss                | 0.572 | [0.570, 0.573]     |
 | Brier score             | 0.193 | [0.193, 0.194]     |
 | ECE                     | 0.002 | [0.002, 0.004]     |
+
+Measured on 340,745 test responses sampled from the full processed file.
+The final model was probably trained on that full file, so these are not
+strictly unseen. A near-identical version (no intercept) trained on the
+much smaller `train_small` scored 71.66%.
 
 ---
 
