@@ -57,9 +57,9 @@ The project includes:
 │
 ├── data/
 │   └── processed/                  # DuckDB-generated Parquet splits
-│       ├── train.parquet           # Training data (~340k rows)
+│       ├── train.parquet           # Training data
 │       ├── train_small.parquet     # Smaller training subset
-│       ├── test_small.parquet      # Test split (used for all evaluation)
+│       ├── test_small.parquet      # Test split, ~340k rows (used for all evaluation)
 │       └── val_small.parquet       # Validation split
 │
 ├── models/
